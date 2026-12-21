@@ -1,17 +1,13 @@
 {
-    "update_time": "2026-12-20 22:45:10",
+    "update_time": "2026-12-22 02:07:50",
     "hsi": {
         "price": 22006.64,
         "change_pct": 0.61
     },
     "strong_sectors": [
         {
-            "sector": "科技互聯網",
-            "score": 0.43
-        },
-        {
             "sector": "能源/石油",
-            "score": 0.43
+            "score": 0.66
         }
     ],
     "stocks": [
@@ -20,7 +16,7 @@
             "symbol": "HKEX:700",
             "name": "騰訊控股",
             "sector": "科技互聯網",
-            "price": 341.0,
+            "price": NaN,
             "signal": "區間震盪",
             "badge": "badge-gray"
         },
@@ -29,16 +25,16 @@
             "symbol": "HKEX:9988",
             "name": "阿里巴巴-SW",
             "sector": "科技互聯網",
-            "price": 81.45,
-            "signal": "區間震盪",
-            "badge": "badge-gray"
+            "price": NaN,
+            "signal": "弱勢探底",
+            "badge": "badge-green"
         },
         {
             "code": "3690",
             "symbol": "HKEX:3690",
             "name": "美團-W",
             "sector": "科技互聯網",
-            "price": 67.35,
+            "price": NaN,
             "signal": "區間震盪",
             "badge": "badge-gray"
         },
@@ -47,7 +43,7 @@
             "symbol": "HKEX:883",
             "name": "中國海洋石油",
             "sector": "能源/石油",
-            "price": 21.66,
+            "price": NaN,
             "signal": "區間震盪",
             "badge": "badge-gray"
         },
@@ -56,7 +52,7 @@
             "symbol": "HKEX:5",
             "name": "匯豐控股",
             "sector": "金融銀行",
-            "price": 118.8,
+            "price": NaN,
             "signal": "弱勢探底",
             "badge": "badge-green"
         },
@@ -65,7 +61,7 @@
             "symbol": "HKEX:939",
             "name": "建設銀行",
             "sector": "金融銀行",
-            "price": 10.04,
+            "price": NaN,
             "signal": "區間震盪",
             "badge": "badge-gray"
         }
