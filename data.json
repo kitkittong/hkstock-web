@@ -1,21 +1,21 @@
 {
-    "update_time": "2026-12-30 00:43:27",
+    "update_time": "2026-12-31 01:19:05",
     "hsi": {
-        "price": 22383.55,
-        "change_pct": -1.38
+        "price": 22496.09,
+        "change_pct": 0.5
     },
     "strong_sectors": [
         {
             "sector": "能源/石油",
-            "score": 1.98
+            "score": 2.4
         },
         {
             "sector": "金融銀行",
-            "score": 0.97
+            "score": 1.62
         },
         {
             "sector": "科技互聯網",
-            "score": 0.91
+            "score": 1.06
         }
     ],
     "stocks": [
