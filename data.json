@@ -1,21 +1,21 @@
 {
-    "update_time": "2026-12-31 01:19:05",
+    "update_time": "2027-01-01 00:40:05",
     "hsi": {
-        "price": 22496.09,
-        "change_pct": 0.5
+        "price": 22723.81,
+        "change_pct": 1.01
     },
     "strong_sectors": [
         {
             "sector": "能源/石油",
-            "score": 2.4
+            "score": 2.56
         },
         {
             "sector": "金融銀行",
-            "score": 1.62
+            "score": 2.04
         },
         {
             "sector": "科技互聯網",
-            "score": 1.06
+            "score": 0.49
         }
     ],
     "stocks": [
@@ -34,8 +34,8 @@
             "name": "阿里巴巴-SW",
             "sector": "科技互聯網",
             "price": NaN,
-            "signal": "區間震盪",
-            "badge": "badge-gray"
+            "signal": "弱勢探底",
+            "badge": "badge-green"
         },
         {
             "code": "3690",
